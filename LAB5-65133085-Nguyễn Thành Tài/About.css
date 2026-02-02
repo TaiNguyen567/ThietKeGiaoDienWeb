@@ -1,0 +1,333 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}   
+html{
+    font-size: 16px;
+    line-height: 20px;
+    color: #000;
+    font-family: "Poppins", sans-serif;
+}
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+.container{
+    display: flex;
+    background-color: #000;
+    height: 50px;
+    align-items: center;
+    justify-content: center;
+}
+.container p{
+    color: white;
+    margin-left: 15%;
+}
+.container a{
+    color: white;
+    text-decoration: underline;
+}
+.container i{
+    color: white;
+}
+.navbar{
+    border-bottom: 1px solid #d5d5d5;
+    padding: 30px 0px 15px 0px;
+}
+.navbar_container{
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: 0 auto;
+    margin-top: px;
+}
+.navbar_container h1{
+    font-size: 25px;
+}
+ul.menu li{
+    display: inline-block;
+    padding: 0px 10px;
+}
+ul.menu li a{
+    color: #000;
+    padding-bottom: 5px;
+}
+ul.menu li a:hover{
+    border-bottom: 1px solid #000;
+}
+.box_user{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 25%;
+}
+.box_user i{
+    margin-left: 20px;
+}
+.search{
+    width: 120%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 10px;
+}
+.search_l{
+    display: flex;
+    background-color: #d5d5d5;
+    border-radius: 10px;
+}
+.search_l input{
+    background-color: #d5d5d5;
+    height: 30px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    width: 200px;
+    padding: 0 10px; /* Thêm padding để chữ không sát lề */
+}
+.search_l i{
+    font-size: 20px;
+    color: #000; /* Màu đen giống trong hình */
+    margin: 0 10px; /* Khoảng cách với input */
+    display: flex;
+    align-items: center;
+}
+.search_r{
+    display: flex;
+}
+.search_r i{
+    font-size: 20px;
+}
+.ourstr_head{
+    display: flex;
+    margin-left: 143px;
+}
+.ourstr_head p{
+    margin: 100px 10px; 
+}
+.ourstr_center{
+    display: flex;
+}
+.ourstr_cenl{
+    width: 50%;
+    justify-content: center;
+    align-items: center;
+    padding: 150px;
+}
+.ourstr_cenl h2{
+    margin-bottom: 80px;
+    font-size: 70px;
+}
+.ourstr_cenl p{
+    padding-bottom: 20px;
+    font-size: 14px;
+}
+.ourstr_cenr{
+    width: 50%;
+}
+.ourstr_cenr img{
+    width: 100%;
+    height: auto;
+}
+.stat {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 135px;
+    padding: 20px;
+    margin-top: 100px;
+}
+
+.stat_item {
+    background-color: #fff; /* Nền trắng giống mẫu */
+    padding: 20px;
+    border-radius: 10px; /* Bo góc nhẹ giống mẫu */
+    width: 250px;
+    border: 2px solid #e0e0e0; /* Viền xám nhạt, giống mẫu */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05); /*Bóng nhẹ để tạo chiều sâu */
+}
+
+.stat_item.highlight {
+    background-color: #ff4d4d; /* Màu đỏ cho ô nổi bật */
+    color: #fff;
+    border: none; /* Ô đỏ không có viền xám */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Bóng nhẹ cho ô đỏ */
+}
+
+.stat_icon {
+    font-size: 30px; /* Kích thước biểu tượng */
+    background-color: #000; /* Nền xám nhạt cho biểu tượng */
+    color: #fff;
+    width: 100px; /* Kích thước khung tròn */
+    height: 100px;
+    line-height: 60px; /* Căn giữa biểu tượng */
+    border-radius: 80%; /* Tạo khung tròn */
+    margin: 0 auto; /* Căn giữa khung tròn */
+    border: 20px solid #e0e0e0; /* Viền xám nhạt cho khung tròn */
+}
+
+.stat_item.highlight .stat_icon {
+    line-height: 70px;
+    font-size: 55px;
+    background-color: #fff; /* Nền trắng cho biểu tượng trong ô đỏ */
+    color: #000; /* Màu biểu tượng trong ô đỏ */
+}
+
+.stat_item h3 {
+    font-size: 24px;
+    margin: 25px;
+    font-weight: bold;
+}
+
+.stat_item p {
+    font-size: 10px;
+    line-height: 1.4;
+}
+.team{
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    gap: 150px;
+}
+.team_pic h4{
+    font-size: 30px;
+    padding: 30px 0px 10px 0px;
+}
+.team_pic p{
+    padding-bottom: 10px;
+}
+.team_icon{
+    display: flex;
+    gap: 20px;
+}
+.team_pic img{
+    width: 100%;
+}
+.carousel-dots {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px 0;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    background-color: #ccc; /* Màu xám cho chấm không hoạt động */
+    border-radius: 50%; /* Tạo hình tròn */
+}
+
+.dot.active {
+    background-color: #ff4d4d; /* Màu đỏ cho chấm hoạt động */
+}
+.support{
+    display: flex;
+    padding: 20px;
+    justify-content: center;
+    gap: 100px;
+    margin-top: 100px;
+}
+.support h5{
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
+.support p{
+    text-align: center;
+    font-size: 14px;
+}
+.sup_icon{
+    text-align: center;
+    font-size: 50px;
+    padding-bottom: 30px;
+    background-color: #000;
+    border: 10px solid #e0e0e0;
+    border-radius: 100%;
+    height: 100px;
+    width: 100px;
+    margin-left: 60px;
+}
+.sup_icon i{
+    color: white;
+    line-height: 80px;
+}
+.foot{
+    background-color: #000;
+    padding: 50px;
+    font-size: 14px;
+    margin-top: 100px;
+}
+.foot_content{
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    padding: 0 50px;
+}
+.foot_section{
+    flex: 1;
+    margin-right: 20px;
+}
+.foot_section:last-child{
+    margin-right: 0 ;
+}
+.foot_section h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: white;
+}
+.foot_section p {
+    margin-bottom: 10px;
+    line-height: 1.5;
+    color: #999;
+}
+.sub_form {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+}
+.sub_form input{
+    padding: 10px;
+    border: 1px solid #fff;
+    border-right: none;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+    width: 150px;
+    background-color: #000;
+}
+.sub_form button {
+    background-color: #fff;
+    border: 1px solid #fff;
+    border-left: none;
+    padding: 10px;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    font-size: 12.5px;
+    background-color: #000;
+    color: #fff;
+}
+.app_down{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.social_icons{
+    display: flex;
+    gap: 20px;
+}
+.social_icons i{
+    font-size: 25px;
+    color: #999;
+}
+.foot_bottom{
+    text-align: center;
+    margin-top: 30px;
+}
+.foot_bottom p{
+    font-size: 12px;
+    color: #999;
+}

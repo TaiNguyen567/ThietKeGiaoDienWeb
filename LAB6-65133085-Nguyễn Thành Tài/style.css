@@ -1,0 +1,151 @@
+.menu-me .active, .menu-me .nav-link:hover {
+    color: red !important;
+}
+body {
+    background-color: #F8F9FB;
+}
+.card-position {
+    position: relative;
+}
+.card-position .card-body {
+    position: absolute;
+    bottom: 40px;
+    left: 0px;
+    padding: 0 30px;
+}
+.carousel-control-prev-icon, .carousel-control-next-icon {
+    background-color: #F3454E; /* Màu đỏ giống mẫu */
+    border-radius: 50%; /* Hình tròn */
+    width: 40px; /* Kích thước biểu tượng */
+    height: 40px; /* Kích thước biểu tượng */
+}
+/* Định dạng chung cho .add-btn */
+.add-btn {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(255, 255, 255, 0.8); /* Màu nền trắng mờ */
+    opacity: 0; /* Ẩn mặc định */
+    transition: opacity 0.3s ease; /* Hiệu ứng chuyển đổi mượt mà */
+    display: flex !important; /* Sử dụng flex để căn giữa */
+}
+
+/* Hiển thị .add-btn khi hover */
+.card-position:hover .add-btn {
+    opacity: 1; /* Hiển thị khi hover */
+}
+
+/* Hiệu ứng mờ cho hình ảnh khi hover */
+.card-position:hover .card-img-top {
+    opacity: 0.5; /* Làm mờ hình ảnh */
+    transition: opacity 0.3s ease; /* Hiệu ứng chuyển đổi mượt mà */
+}
+
+/* Định dạng nút "Thêm vào giỏ" */
+.add-btn .btn-add-to-cart {
+    background-color: #F3454E; /* Màu đỏ giống mẫu */
+    color: white; /* Chữ trắng */
+    padding: 10px 20px; /* Kích thước nút */
+    border: none;
+    border-radius: 25px; /* Bo góc nút */
+    margin-bottom: 10px; /* Khoảng cách giữa hai nút */
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    position: static; /* Bỏ position absolute để nút hiển thị đúng trong flex */
+}
+
+/* Định dạng nút "Mua ngay" */
+.add-btn .btn-buy-now {
+    background-color: #000; /* Màu đen giống mẫu */
+    color: white; /* Chữ trắng */
+    padding: 10px 20px; /* Kích thước nút */
+    border: none;
+    border-radius: 25px; /* Bo góc nút */
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    position: static; /* Bỏ position absolute */
+}
+
+/* Đảm bảo các nút không bị đè lên nhau */
+.add-btn {
+    flex-direction: column; /* Xếp nút theo cột */
+    justify-content: center; /* Căn giữa theo chiều dọc */
+    align-items: center; /* Căn giữa theo chiều ngang */
+}
+/* Định dạng footer */
+.footer-section {
+    
+    padding: 40px 0; /* Khoảng đệm trên dưới */
+}
+
+/* Tiêu đề trong footer */
+.footer-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-transform: uppercase; /* Chữ in hoa */
+}
+
+/* Danh sách thông tin liên hệ */
+.footer-contact li {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.footer-section .container{
+    background-color: #1A3C34; /* Màu xanh đậm giống mẫu */
+    color: white; /* Chữ trắng */
+}
+
+.footer-section .container{
+    padding: 50px; /* Khoảng đệm trên dưới */
+}
+.footer-contact .icon {
+    margin-right: 10px; /* Khoảng cách giữa biểu tượng và nội dung */
+}
+
+/* Phần giới thiệu */
+.footer-section p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.row{
+    display: flex;
+    
+}
+
+/* Biểu tượng mạng xã hội */
+.social-icon {
+    width: 40px;
+    height: 40px;
+    background-color: rgb(255, 255, 255); /* Nền trắng cho biểu tượng */
+    color: #000000; /* Màu biểu tượng */
+    border-radius: 50%; /* Hình tròn */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 18px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.social-icon:hover {
+    background-color: #F3454E; /* Màu đỏ khi hover */
+    color: white;
+}
+
+/* Phần bản quyền */
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.2); /* Đường viền trên */
+    padding-top: 20px;
+    margin-top: 30px;
+    font-size: 14px;
+}
+
+.footer-bottom p {
+    margin: 0;
+}

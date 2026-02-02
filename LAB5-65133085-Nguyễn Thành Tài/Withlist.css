@@ -1,0 +1,196 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}   
+html{
+    font-size: 16px;
+    line-height: 20px;
+    color: #000;
+    font-family: "Poppins", sans-serif;
+}
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+.container{
+    display: flex;
+    background-color: #000;
+    height: 50px;
+    align-items: center;
+    justify-content: center;
+}
+.container p{
+    color: white;
+    margin-left: 15%;
+}
+.container a{
+    color: white;
+    text-decoration: underline;
+}
+.container i{
+    color: white;
+}
+.navbar{
+    border-bottom: 1px solid #d5d5d5;
+    padding: 30px 0px 15px 0px;
+}
+.navbar_container{
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: 0 auto;
+    margin-top: px;
+}
+.navbar_container h1{
+    font-size: 25px;
+}
+ul.menu li{
+    display: inline-block;
+    padding: 0px 10px;
+}
+ul.menu li a{
+    color: #000;
+    padding-bottom: 5px;
+}
+ul.menu li a:hover{
+    border-bottom: 1px solid #000;
+}
+.box_user{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 25%;
+}
+.box_user i{
+    margin-left: 20px;
+}
+.search{
+    width: 120%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 10px;
+}
+.search_l{
+    display: flex;
+    background-color: #d5d5d5;
+    border-radius: 10px;
+}
+.search_l input{
+    background-color: #d5d5d5;
+    height: 30px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    width: 200px;
+    padding: 0 10px; /* Thêm padding để chữ không sát lề */
+}
+.search_l i{
+    font-size: 20px;
+    color: #000; /* Màu đen giống trong hình */
+    margin: 0 10px; /* Khoảng cách với input */
+    display: flex;
+    align-items: center;
+}
+.search_r{
+    display: flex;
+}
+.search_r i{
+    font-size: 20px;
+}
+.withlist{
+    width: 80%;
+    margin: 100px auto 0px auto;
+}
+.withlist_head{
+    display: flex;
+    justify-content: space-between;
+}
+.withlist_head p{
+    align-content: center;
+}
+.withlist_head button{
+    width: 200px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    background-color: white;
+}
+/*!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!*/
+.product-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin-top: 70px;
+}
+
+.product-card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    width: 23%;
+    position: relative;/*!!!!!!!!!!!!!*/
+    text-align: center;
+    padding-bottom: 15px;
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    padding: 20px;
+}
+.discount-tag {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: red;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.product-info {
+    text-align: left;
+}
+
+.product-info h3 {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.price {
+    font-size: 18px;
+    color: #333;
+}
+
+.original-price {
+    text-decoration: line-through;
+    color: #999;
+    margin-right: 10px;
+}
+
+.discounted-price {
+    color: red;
+    font-weight: bold;
+}
+.add-to-cart {
+    background-color: #333;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.add-to-cart:hover {
+    background-color: #555;
+}
+/*!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!*/

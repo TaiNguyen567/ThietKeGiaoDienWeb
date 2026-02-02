@@ -1,0 +1,244 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 16px;
+    line-height: 20px;
+    color: #000;
+    font-family: "Poppins", sans-serif;
+}
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+.container{
+    display: flex;
+    background-color: #000;
+    height: 50px;
+    align-items: center;
+    justify-content: center;
+}
+.container p{
+    color: white;
+    margin-left: 15%;
+}
+.container a{
+    color: white;
+    text-decoration: underline;
+}
+.container i{
+    color: white;
+}
+.navbar{
+    border-bottom: 1px solid #d5d5d5;
+    padding: 30px 0px 15px 0px;
+}
+.navbar_container{
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: 0 auto;
+    margin-top: px;
+}
+.navbar_container h1{
+    font-size: 25px;
+}
+ul.menu li{
+    display: inline-block;
+    padding: 0px 10px;
+}
+ul.menu li a{
+    color: #000;
+    padding-bottom: 5px;
+}
+ul.menu li a:hover{
+    border-bottom: 1px solid #000;
+}
+.box_user{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 25%;
+}
+.box_user i{
+    margin-left: 20px;
+}
+.search{
+    width: 120%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 10px;
+}
+.search_l{
+    display: flex;
+    background-color: #d5d5d5;
+    border-radius: 10px;
+}
+.search_l input{
+    background-color: #d5d5d5;
+    height: 30px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    width: 200px;
+    padding: 0 10px; /* Thêm padding để chữ không sát lề */
+}
+.search_l i{
+    font-size: 20px;
+    color: #000; /* Màu đen giống trong hình */
+    margin: 0 10px; /* Khoảng cách với input */
+    display: flex;
+    align-items: center;
+}
+.search_r{
+    display: flex;
+}
+.search_r i{
+    font-size: 20px;
+}
+.content{
+    margin-top: 70px;
+    display: flex;
+}
+.left_content{
+    width: 50%;
+}
+.left_content img {
+    max-width: 100%;
+    height: auto;
+}
+.right_content{
+    width: 50%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    padding: 40px;
+}
+.right_head {
+    width: 100%;
+    max-width: 400px; /* Giới hạn chiều rộng của biểu mẫu */
+    text-align: left;
+}
+.right_head h1 {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 70px;
+}
+.right_head p {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 30px;
+}
+.login_form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Khoảng cách giữa các trường nhập liệu */
+}
+.form_group input {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+}
+.form_action{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.login_btn{
+    background-color: #ff0000; /* Màu đỏ như trong hình */
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+}
+.forgot_password {
+    color: #ff0000;
+    font-size: 14px;
+    text-decoration: none;
+}
+.foot{
+    background-color: #000;
+    padding: 50px;
+    font-size: 14px;
+    margin-top: 100px;
+}
+.foot_content{
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    padding: 0 50px;
+}
+.foot_section{
+    flex: 1;
+    margin-right: 20px;
+}
+.foot_section:last-child{
+    margin-right: 0 ;
+}
+.foot_section h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: white;
+}
+.foot_section p {
+    margin-bottom: 10px;
+    line-height: 1.5;
+    color: #999;
+}
+.sub_form {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+}
+.sub_form input{
+    padding: 10px;
+    border: 1px solid #fff;
+    border-right: none;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+    width: 150px;
+    background-color: #000;
+}
+.sub_form button {
+    background-color: #fff;
+    border: 1px solid #fff;
+    border-left: none;
+    padding: 10px;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    font-size: 12.5px;
+    background-color: #000;
+    color: #fff;
+}
+.app_down{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.social_icons{
+    display: flex;
+    gap: 20px;
+}
+.social_icons i{
+    font-size: 25px;
+    color: #999;
+}
+.foot_bottom{
+    text-align: center;
+    margin-top: 30px;
+}
+.foot_bottom p{
+    font-size: 12px;
+    color: #999;
+}

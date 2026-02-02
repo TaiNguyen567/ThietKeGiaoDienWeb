@@ -1,0 +1,233 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 18px;
+    width: 100%;
+}
+/*khung trái*/
+.clear{clear:both;}
+.left{
+    float: left;
+    width: 20%;
+    background-color: #040B15;
+    color: #fff;
+    height: 100vh;
+    text-align: center;
+    position: fixed;
+}
+.left_img{
+    text-align: center;
+    margin: 10px 0px;
+}
+.left_img img{
+    width: 40%;
+    border-radius: 50%;
+    border:10px solid #2d3041
+}
+.left h1{
+    font: size 1.5rem ;
+    text-align: center;
+    margin: 10px 0px;
+}
+.left_icon i{
+    background-color: #212531;
+    border-radius: 50%;
+    padding: 10px;
+    margin: 5px;
+}
+.left_menu{
+    list-style: none;
+    text-align: left;
+}
+.left_menu li{
+    margin: 20px;
+    font-size: 20px;
+    padding: 10px;
+}
+.left_menu li a{
+    color: #A7AABB;
+    text-decoration: none;
+}
+.left_menu li:first-child i{
+    color: #2581B5;
+}
+/*khung phải*/
+.right{
+    width: 80%;
+    float: left;
+    padding-left: 20px;
+    height: 100vh;
+    position: absolute;
+    left: 20%;
+    top: 0;
+}
+.title h1{
+    color: #072e67;
+    font-size: 30px;
+    padding: 20px 0px;
+}
+.title hr{
+    background-color: #129adc;
+    height: 5px;
+    width: 50px;
+    margin-bottom: 30px;
+}
+.about_student{
+    display: grid;
+    margin-top: 30px;
+    grid-template-columns: 30% 70%;
+    column-gap: 50px;
+}
+.about_student img{
+    width: 100%;
+    height: 80%;
+}
+
+.information h2{
+    font-size: 30px;
+    color: #27456f;
+    padding-bottom: 15px;
+}
+.information p{
+    padding-bottom: 10px;
+}
+.infor_content{
+    display: grid;
+    grid-template-columns: repeat(2, 2fr);
+    gap: 15px;
+}
+.infor_content p i{
+    color: #7E9CAE;
+    padding-right: 10px;
+}
+.infor_content p content{
+    font-weight: bold;
+}
+.fact_icons{
+    display:flex;
+    justify-content: space-around;
+}
+.box{
+    width: 17%;
+    display: grid;
+    grid-template-columns: 20% 80%;
+    margin-top: 30px;
+    gap: 10px;
+}
+.box i{
+    color: #2895BA;
+    font-size: 40px;
+}
+.box h3{
+    font-size: 40px;
+    letter-spacing: 0.7;
+    padding-bottom: 15px;
+}
+.resume{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 20px;
+    margin-top: 30px;
+    padding-left: 0%;
+}
+.resume h3{
+    color: #050D18;
+    font-size: 35px;
+    text-transform: uppercase;
+}
+.resume h4{
+    font-size: 15px;
+    padding-left: 10px;
+    color: #050D18;
+    font-size: 10px 0px;
+    text-transform: uppercase;
+    padding-top: 10px;
+}
+.box_resume_content{
+    border-left: 3px solid #1F5297;
+    padding-left: 20px;
+}
+.box_resume_content p{
+    padding: 15px 0px;
+}
+.box_resume_content ul{
+    padding-left: 12px;
+}
+.box_resume_content ul li{
+    padding-bottom: 20px;
+}
+.contact_content{
+    display: grid;
+    grid-template-columns: 40% 60%;
+    gap: 10px;
+ }
+ .box_left{
+    margin-top: 25px;
+    margin-left: 10px;
+    padding: 25px;
+    box-shadow: 5px -5px 15px 10px #f2f2f2 ; 
+ }
+ .box_right{
+    margin-top: 25px;
+    margin-left: 5px;
+    margin-right: 20px;
+    padding: 25px;
+    box-shadow: -5px -5px 15px 10px #f2f2f2 ; 
+    line-height: 30px;
+ }
+ .box_left ul li{
+    list-style: none;
+    display: flex;
+ }
+ .box_left ul li i{
+    background-color: #DDF3FC;
+    border-radius: 50%;
+    color:#3896CA;
+    font-size: 25px;
+    padding: 15px;
+    margin-bottom: 15px;
+ }
+ .box_left ul li div{
+    margin: 10px;
+ }
+ .boxr_input{
+   display: grid;
+   grid-template-columns: repeat(2,1fr);
+   gap: 20px;
+   margin-bottom: 10px;
+ }
+ .labelbox{
+    margin: 30px 0;
+ }
+ .boxr_input div input{
+    border: #e0e0e0 1px solid;
+    width: 100%;
+    height: 40px;
+ }
+ #subject{
+    border: #e0e0e0 1px solid;
+    width: 100%;
+    height: 40px;
+ }
+ #mess{
+    border: #e0e0e0 1px solid;
+    width: 100%;
+    height: 250px;
+ }
+ #Send{
+    background-color: #139DDC;
+    color: #fff;
+    border: none;
+    border-radius: 2px;
+    padding: 10px;
+ }
+ #submit{
+    text-align: center;
+    margin-top: 2px;
+ }
